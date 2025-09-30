@@ -36,3 +36,9 @@ def test_memory_clear(calc_fixture):
     calc_fixture.memory_store(5)
     calc_fixture.memory_clear()
     assert calc_fixture.memory_recall() == 0
+
+
+def test_update_display(calc_fixture):
+    """Test that update_display sets the display string."""
+    calc_fixture.update_display(42)
+    assert calc_fixture.display == "42"
