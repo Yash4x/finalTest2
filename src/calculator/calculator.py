@@ -1,7 +1,6 @@
 """Calculator implementation that uses our operations."""
 
 from .operations import add, divide, multiply, subtract
-from .scientific import power, square_root
 
 
 class Calculator:
@@ -44,30 +43,3 @@ class Calculator:
     def memory_clear(self):
         """Clear the memory."""
         self.memory = 0
-
-    # Add these methods to the Calculator class
-    def square_root(self, x):
-        """Calculate the square root of x."""
-        return square_root(x)
-
-    def power(self, base, exponent):
-        """Calculate base raised to the power of exponent."""
-        return power(base, exponent)
-
-    def memory_add(self, value):
-        """
-        Add a value to the memory.
-
-        Args:
-            value: Value to add to memory
-        """
-        self.memory += value
-
-    def memory_subtract(self, value):
-        """
-        Subtract a value from the memory.
-
-        Args:
-            value: Value to subtract from memory
-        """
-        self.memory -= value
