@@ -50,8 +50,8 @@ def divide(a, b):
         The quotient a/b
 
     Raises:
-        ZeroDivisionError: If b is 0
+        ValueError: If b is 0
     """
     if b == 0:
-        raise ZeroDivisionError("Cannot divide by zero")
+        raise ValueError("Cannot divide by zero")
     return a / b
